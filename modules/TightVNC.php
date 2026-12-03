@@ -6,7 +6,7 @@ class TightVNC extends PatchBase {
 	}
 	function check() : bool {
 		if ($this->fetch('https://www.tightvnc.com/download.php'))
-			return $this->parse('/Download TightVNC for Windows \(Version ([\d\.]+)\)/');
+			return $this->parse('/<h2>Download TightVNC ([\d\.]+)/');
 		return false;
 	}
 }
